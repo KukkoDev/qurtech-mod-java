@@ -1,15 +1,20 @@
 package com.github.kukkodev.qurtech
 
+import com.github.kukkodev.qurtech.group.ModCreativeTabs
 import net.fabricmc.api.ModInitializer
-import org.slf4j.LoggerFactory
 
 object QurTech : ModInitializer {
-    private val logger = LoggerFactory.getLogger("qurtech")
+    private val logger = logger()
+	const val MOD_ID = "qurtech"
 
 	override fun onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
-		logger.info("Hello Fabric world!")
+		logger.info("QurTech Initialized!")
+
+		// Items
+
+		// Blocks
+
+		// Other
+		ModCreativeTabs.initialize()
 	}
 }
